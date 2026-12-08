@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="entra-id-logo.PNG" width="400" alt="Microsoft Entra ID"/>
+  <img src="PASTE-ADDRESS-HERE" width="400" alt="Microsoft Entra ID"/>
 </p>
 
 <h1 align="center">Microsoft Entra ID User Support Lab</h1>
