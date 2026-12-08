@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="images/entra-id-logo.svg" width="150" alt="Microsoft Entra ID icon"/>
+  <img src="images/entra-id-logo.png" width="150" alt="Microsoft Entra ID icon"/>
 </p>
 <h1 align="center">Microsoft Entra ID User Support Lab</h1>
 <h3 align="center">User Accounts, Multifactor Authentication, and Help Desk Support</h3>
