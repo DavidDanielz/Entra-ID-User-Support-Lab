@@ -1,8 +1,6 @@
-<div align="center">
-
-![Microsoft Entra ID](https://img.shields.io/badge/Microsoft_Entra_ID-0078D4?style=for-the-badge)
-
-</div>
+<p align="center">
+  <img src="entra-id-logo.svg" width="400" alt="Microsoft Entra ID"/>
+</p>
 
 <h1 align="center">Microsoft Entra ID User Support Lab</h1>
 <h3 align="center">User Accounts, Multifactor Authentication, and Help Desk Support</h3>
