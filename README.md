@@ -5,11 +5,11 @@
 <h1 align="center">Microsoft Entra ID User Support Lab</h1>
 <h3 align="center">User Management, Multifactor Authentication, and Identity Support</h3>
 
+
 <p align="center">
-  <img src="https://img.shields.io/badge/Identity_and_Access_Management-IAM-00599C?style=flat-square"/>
-  <img src="https://img.shields.io/badge/IT_Support-Help_Desk-28A745?style=flat-square"/>
-  <img src="https://img.shields.io/badge/Environment-Cloud-0078D4?style=flat-square"/>
-  <img src="https://img.shields.io/badge/Project-Completed-28A745?style=flat-square"/>
+  <img src="https://img.shields.io/badge/IT_Support-Help_Desk-0078D4?style=flat-square&labelColor=003366" height="25"/>
+  <img src="https://img.shields.io/badge/Identity_and_Access_Management-IAM-0078D4?style=flat-square&labelColor=003366" height="25"/>
+  <img src="https://img.shields.io/badge/Environment-Cloud-0078D4?style=flat-square&labelColor=003366" height="25"/>
 </p>
 
 ---
