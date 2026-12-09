@@ -1,4 +1,3 @@
-
 <p align="center">
   <img src="https://img.shields.io/badge/Microsoft_Entra_ID-0078D4?style=for-the-badge" width="500" alt="Microsoft Entra ID"/>
 </p>
@@ -49,9 +48,9 @@ Throughout this project, I worked from both the administrator's and the end user
 | Security group management | Step 2 |
 | Tenant security configuration | Step 3 |
 | End-user MFA registration | Step 4 |
-| Administrative MFA reset | Step 5 |
-| Session revocation and audit logs | Step 6 |
-| MFA recovery and account access | Step 7 |
+| Administrative MFA reset, session revocation and audit logs | Step 5 |
+| MFA recovery | Step 6 |
+| Successful account sign-in | Step 7 |
 | Sign-in log investigation | Step 8 |
 | Authentication failure analysis | Step 9 |
 | Successful MFA log analysis | Step 10 |
@@ -89,6 +88,10 @@ Throughout this project, I worked from both the administrator's and the end user
 5. Securely retained the temporary password.
 6. Reviewed the account configuration and created the user.
 
+**Account configuration:**
+
+![New user setup](01-new-user-setup.png)
+
 **Result:** Jon Snow was successfully provisioned as a member of the Microsoft Entra ID tenant.
 
 ![Jon Snow user account](01-new-user.png)
@@ -114,6 +117,10 @@ Throughout this project, I worked from both the administrator's and the end user
 3. Created the security group.
 4. Opened the group's **Members** section.
 5. Verified that Jon Snow was listed as a direct member.
+
+**Group configuration:**
+
+![Security group setup](02-group-setup.png)
 
 **Result:** Jon Snow was successfully assigned to the Nights-Watch-Security group.
 
@@ -156,13 +163,17 @@ Security defaults provide baseline identity protections, including MFA registrat
 6. Connected the account to the Microsoft Authenticator mobile application.
 7. Completed the registration process.
 
+**Before MFA registration:**
+
+![Security information before MFA](04-before-mfa.png)
+
 **Result:** Microsoft Authenticator was successfully registered as an authentication method for Jon Snow.
 
 ![Microsoft Authenticator successfully registered](04-mfa-registered.png)
 
 ---
 
-### Step 5: Perform an Administrative MFA Reset
+### Step 5: Reset MFA and Revoke Sessions
 
 **Goal:** Simulate a Help Desk incident involving an employee who replaced their mobile device.
 
@@ -184,13 +195,13 @@ Security defaults provide baseline identity protections, including MFA registrat
 
 **Result:** Jon Snow's existing Microsoft Authenticator registration was removed, allowing the authentication method to be registered again.
 
-![Administrative MFA reset](05-reregister-mfa.png)
+![Require MFA re-registration](05-reregister-mfa.png)
+
+![MFA reset confirmed](05-mfa-reset-confirmed.png)
 
 **Security consideration:** In a production environment, the technician must verify the employee's identity and follow organizational security procedures before resetting authentication methods. This project used a controlled test account.
 
----
-
-### Step 6: Revoke Sessions and Review Audit Logs
+#### Session Revocation and Audit Log Review
 
 **Goal:** Invalidate existing sessions and verify administrative activity through audit logs.
 
@@ -208,18 +219,19 @@ Security defaults provide baseline identity protections, including MFA registrat
 | Activity | Status |
 | :--- | :--- |
 | Admin deleted security info | Success |
-| Update user | Success |
 | Update StsRefreshTokenValidFrom Timestamp | Success |
 
 **Result:** The audit logs recorded successful administrative changes, including removal of security information and updates associated with session revocation.
 
 Session revocation invalidates refresh tokens and requires reauthentication as affected sessions expire or are reevaluated.
 
-![Administrative audit log investigation](images/07-audit-logs.png)
+![Session revocation](05-revoke-sessions.png)
+
+*Audit log findings are documented above; no separate audit log screenshot is included.*
 
 ---
 
-### Step 7: Restore Multifactor Authentication
+### Step 6: Restore Multifactor Authentication
 
 **Goal:** Restore the employee's authentication method and confirm account access.
 
@@ -236,6 +248,22 @@ Session revocation invalidates refresh tokens and requires reauthentication as a
 **Result:** Jon Snow successfully re-registered Microsoft Authenticator and regained access to the account.
 
 ![Microsoft Authenticator restored](06-mfa-restored.png)
+
+---
+
+### Step 7: Verify Successful Sign-in
+
+**Goal:** Confirm that the employee can access the account after recovery.
+
+**Procedure:**
+
+1. Signed in as Jon Snow using valid credentials.
+2. Confirmed that the Microsoft account page loaded successfully.
+3. Verified that account access was restored.
+
+**Result:** Jon Snow successfully accessed the account. This confirms account access, not a fresh MFA challenge.
+
+![Successful employee sign-in](07-successful-sign-in.png)
 
 ---
 
@@ -364,7 +392,7 @@ This demonstrated how administrators can inspect authentication details rather t
 
 ## 🎫 Step 12: Help Desk Incident Documentation
 
-The following simulated support ticket documents the incident, investigation, corrective actions, and resolution.
+The following written, simulated support ticket (not an exported ticket from a ticketing system) documents the incident, investigation, corrective actions, and resolution.
 
 ### Incident Summary
 
@@ -378,7 +406,7 @@ The following simulated support ticket documents the incident, investigation, co
 | Subcategory | MFA Recovery |
 | Priority | Medium |
 | Assigned to | IT Help Desk |
-| Status | Resolved |
+| Status | Resolved in lab — registration and access restored |
 
 ### Issue Description
 
@@ -447,10 +475,10 @@ flowchart TD
     D --> E[Revoke Existing Sessions]
     E --> F[Review Audit Logs]
     F --> G[Employee Registers Authenticator]
-    G --> H[Review Sign-in Logs]
+    G --> L[Confirm Account Access]
+    L --> H[Review Sign-in Logs]
     H --> I[Verify Restored Authentication Method]
-    I --> J[Confirm Account Access]
-    J --> K[Document and Resolve Ticket]
+    I --> K[Document and Resolve Ticket]
 ```
 
 ---
@@ -473,7 +501,7 @@ flowchart TD
 - Microsoft Authenticator recovery
 - Session revocation
 - Security defaults verification
-- Identity verification procedures
+- Identity verification requirements (simulated scenario)
 
 ### Troubleshooting and Investigation
 
@@ -514,6 +542,7 @@ Finally, this project reinforced the importance of verifying administrative chan
 
 - Verify user identity before resetting authentication methods.
 - Never include passwords or authentication QR codes in documentation.
+- Review screenshots for personal information, IP addresses, and tenant identifiers before publishing.
 - Apply the principle of least privilege.
 - Review audit logs after administrative changes.
 - Revoke sessions when appropriate during account recovery.
