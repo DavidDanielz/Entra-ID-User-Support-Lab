@@ -570,7 +570,7 @@ Finally, this project reinforced the importance of verifying administrative chan
 Hands-on IT Support and Identity and Access Management portfolio project.
 
 - [LinkedIn](https://www.linkedin.com/in/daviddperalta/)
-- [GitHub](https://github.com/DavidDanielz)
+
 
 ---
 
