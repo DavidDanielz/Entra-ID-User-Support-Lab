@@ -49,7 +49,7 @@ I built this lab to practice a common help desk request: a user gets a new phone
 
 **Result:** [Write what you saw]
 
-<!-- ![New test user](images/01-new-user.png) -->
+![New test user](images/01-new-user.png)
 
 ---
 
@@ -66,7 +66,7 @@ I built this lab to practice a common help desk request: a user gets a new phone
 
 **Result:** [Write what you saw]
 
-<!-- ![Group with test user](images/02-group-member.png) -->
+![Group with test user](images/02-group-member.png)
 
 ---
 
@@ -82,7 +82,7 @@ I built this lab to practice a common help desk request: a user gets a new phone
 
 **Result:** [Write what you saw]
 
-<!-- ![Security defaults enabled](images/03-security-defaults.png) -->
+![Security defaults enabled](images/03-security-defaults.png)
 
 ---
 
@@ -100,7 +100,7 @@ I built this lab to practice a common help desk request: a user gets a new phone
 
 **Result:** [Write what you saw]
 
-<!-- ![MFA setup complete](images/04-mfa-registered.png) -->
+![MFA setup complete](images/04-mfa-registered.png)
 
 ---
 
@@ -121,8 +121,9 @@ I built this lab to practice a common help desk request: a user gets a new phone
 
 **Result:** [Write what you saw]
 
-<!-- ![Require re-register MFA](images/05-reregister-mfa.png) -->
-<!-- ![User registered again](images/06-mfa-restored.png) -->
+![Require re-register MFA](images/05-reregister-mfa.png)
+
+![User registered again](images/06-mfa-restored.png)
 
 ---
 
@@ -131,8 +132,11 @@ I built this lab to practice a common help desk request: a user gets a new phone
 **Internal note:**
 
 > **Issue:** User replaced their phone and could not approve sign-in.
+>
 > **Identity check:** [How you verified the user]
+>
 > **Fix:** Required MFA re-registration and revoked sessions.
+>
 > **Verification:** [What proved it worked]
 
 **Reply to the user:**
