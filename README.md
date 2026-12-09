@@ -119,7 +119,7 @@ Throughout this project, I worked from both the administrator's and the end user
 
 This demonstrates how organizations can organize identities by department and establish a foundation for group-based access management.
 
-![Night's Watch security group membership](images/02-group-member.png)
+![Night's Watch security group membership](02-group-member.png)
 
 ---
 
@@ -138,7 +138,7 @@ This demonstrates how organizations can organize identities by department and es
 
 Security defaults provide baseline identity protections, including MFA registration and additional authentication when required.
 
-![Microsoft Entra security defaults enabled](images/03-security-defaults.png)
+![Microsoft Entra security defaults enabled](03-security-defaults.png)
 
 ---
 
@@ -158,7 +158,7 @@ Security defaults provide baseline identity protections, including MFA registrat
 
 **Result:** Microsoft Authenticator was successfully registered as an authentication method for Jon Snow.
 
-![Microsoft Authenticator successfully registered](images/04-mfa-registered.png)
+![Microsoft Authenticator successfully registered](04-mfa-registered.png)
 
 ---
 
@@ -184,7 +184,7 @@ Security defaults provide baseline identity protections, including MFA registrat
 
 **Result:** Jon Snow's existing Microsoft Authenticator registration was removed, allowing the authentication method to be registered again.
 
-![Administrative MFA reset](images/05-reregister-mfa.png)
+![Administrative MFA reset](05-reregister-mfa.png)
 
 **Security consideration:** In a production environment, the technician must verify the employee's identity and follow organizational security procedures before resetting authentication methods. This project used a controlled test account.
 
@@ -235,7 +235,7 @@ Session revocation invalidates refresh tokens and requires reauthentication as a
 
 **Result:** Jon Snow successfully re-registered Microsoft Authenticator and regained access to the account.
 
-![Microsoft Authenticator restored](images/06-mfa-restored.png)
+![Microsoft Authenticator restored](06-mfa-restored.png)
 
 ---
 
@@ -261,7 +261,7 @@ Session revocation invalidates refresh tokens and requires reauthentication as a
 
 **Result:** Successfully located and reviewed authentication events associated with Jon Snow's account.
 
-![Microsoft Entra sign-in logs](images/08-sign-in-logs.png)
+![Microsoft Entra sign-in logs](08-sign-in-logs.png)
 
 ---
 
@@ -296,7 +296,7 @@ Microsoft displayed an error indicating that the account or password was incorre
 
 **Result:** Identified an invalid credentials error through sign-in log analysis and confirmed subsequent successful account access.
 
-![Failed sign-in error investigation](images/09-failed-sign-in-details.png)
+![Failed sign-in error investigation](09-failed-sign-in-details.png)
 
 ---
 
@@ -326,7 +326,7 @@ Microsoft displayed an error indicating that the account or password was incorre
 
 This demonstrated how administrators can inspect authentication details rather than relying only on the overall sign-in status.
 
-![Successful MFA authentication details](images/10-mfa-authentication-details.png)
+![Successful MFA authentication details](10-mfa-authentication-details.png)
 
 ---
 
@@ -356,7 +356,7 @@ This demonstrated how administrators can inspect authentication details rather t
 
 **Result:** Confirmed that Microsoft Authenticator was restored and listed as a usable authentication method.
 
-![Administrator-side MFA recovery verification](images/11-mfa-recovery-verified.png)
+![Administrator-side MFA recovery verification](11-mfa-recovery-verified.png)
 
 **Testing limitation:** The subsequent sign-in did not trigger a new MFA challenge. Security defaults do not necessarily require MFA during every standard user sign-in. Successful account access and restored MFA registration were verified, but a fresh post-recovery MFA challenge was not observed.
 
