@@ -75,7 +75,9 @@ Throughout this project, I worked from both the administrator's and the end user
 
 ## ⚙️ Lab Implementation
 
-### Step 1: Create a Cloud User Account
+<h3>
+  <img src="https://img.shields.io/badge/STEP_1-CREATE_A_CLOUD_USER_ACCOUNT-0078D4?style=for-the-badge&labelColor=003366" alt="Step 1: Create a Cloud User Account"/>
+</h3>
 
 **Goal:** Provision a new employee account within Westeros Enterprises.
 
@@ -98,7 +100,9 @@ Throughout this project, I worked from both the administrator's and the end user
 
 ---
 
-### Step 2: Create and Assign a Security Group
+<h3>
+  <img src="https://img.shields.io/badge/STEP_2-CREATE_AND_ASSIGN_A_SECURITY_GROUP-0078D4?style=for-the-badge&labelColor=003366" alt="Step 2: Create and Assign a Security Group"/>
+</h3>
 
 **Goal:** Organize employee access through security group membership.
 
@@ -130,7 +134,9 @@ This demonstrates how organizations can organize identities by department and es
 
 ---
 
-### Step 3: Verify Security Defaults
+<h3>
+  <img src="https://img.shields.io/badge/STEP_3-VERIFY_SECURITY_DEFAULTS-0078D4?style=for-the-badge&labelColor=003366" alt="Step 3: Verify Security Defaults"/>
+</h3>
 
 **Goal:** Confirm that baseline identity security protections are enabled.
 
@@ -149,7 +155,9 @@ Security defaults provide baseline identity protections, including MFA registrat
 
 ---
 
-### Step 4: Register Multifactor Authentication
+<h3>
+  <img src="https://img.shields.io/badge/STEP_4-REGISTER_MULTIFACTOR_AUTHENTICATION-0078D4?style=for-the-badge&labelColor=003366" alt="Step 4: Register Multifactor Authentication"/>
+</h3>
 
 **Goal:** Experience MFA registration from the end user's perspective.
 
@@ -173,7 +181,9 @@ Security defaults provide baseline identity protections, including MFA registrat
 
 ---
 
-### Step 5: Reset MFA and Revoke Sessions
+<h3>
+  <img src="https://img.shields.io/badge/STEP_5-RESET_MFA_AND_REVOKE_SESSIONS-0078D4?style=for-the-badge&labelColor=003366" alt="Step 5: Reset MFA and Revoke Sessions"/>
+</h3>
 
 **Goal:** Simulate a Help Desk incident involving an employee who replaced their mobile device.
 
@@ -231,7 +241,9 @@ Session revocation invalidates refresh tokens and requires reauthentication as a
 
 ---
 
-### Step 6: Restore Multifactor Authentication
+<h3>
+  <img src="https://img.shields.io/badge/STEP_6-RESTORE_MULTIFACTOR_AUTHENTICATION-0078D4?style=for-the-badge&labelColor=003366" alt="Step 6: Restore Multifactor Authentication"/>
+</h3>
 
 **Goal:** Restore the employee's authentication method and confirm account access.
 
@@ -251,7 +263,9 @@ Session revocation invalidates refresh tokens and requires reauthentication as a
 
 ---
 
-### Step 7: Verify Successful Sign-in
+<h3>
+  <img src="https://img.shields.io/badge/STEP_7-VERIFY_SUCCESSFUL_SIGN--IN-0078D4?style=for-the-badge&labelColor=003366" alt="Step 7: Verify Successful Sign-in"/>
+</h3>
 
 **Goal:** Confirm that the employee can access the account after recovery.
 
@@ -267,7 +281,9 @@ Session revocation invalidates refresh tokens and requires reauthentication as a
 
 ---
 
-### Step 8: Investigate Sign-in Logs
+<h3>
+  <img src="https://img.shields.io/badge/STEP_8-INVESTIGATE_SIGN--IN_LOGS-0078D4?style=for-the-badge&labelColor=003366" alt="Step 8: Investigate Sign-in Logs"/>
+</h3>
 
 **Goal:** Review authentication activity and identify successful, failed, and interrupted sign-in attempts.
 
@@ -293,7 +309,9 @@ Session revocation invalidates refresh tokens and requires reauthentication as a
 
 ---
 
-### Step 9: Investigate a Failed Sign-in
+<h3>
+  <img src="https://img.shields.io/badge/STEP_9-INVESTIGATE_A_FAILED_SIGN--IN-0078D4?style=for-the-badge&labelColor=003366" alt="Step 9: Investigate a Failed Sign-in"/>
+</h3>
 
 **Goal:** Identify the cause of an authentication failure using Microsoft Entra sign-in logs.
 
@@ -328,7 +346,9 @@ Microsoft displayed an error indicating that the account or password was incorre
 
 ---
 
-### Step 10: Analyze Successful MFA Authentication
+<h3>
+  <img src="https://img.shields.io/badge/STEP_10-ANALYZE_SUCCESSFUL_MFA_AUTHENTICATION-0078D4?style=for-the-badge&labelColor=003366" alt="Step 10: Analyze Successful MFA Authentication"/>
+</h3>
 
 **Goal:** Examine a successful multifactor authentication event.
 
@@ -358,7 +378,9 @@ This demonstrated how administrators can inspect authentication details rather t
 
 ---
 
-### Step 11: Verify MFA Recovery as Administrator
+<h3>
+  <img src="https://img.shields.io/badge/STEP_11-VERIFY_MFA_RECOVERY_AS_ADMINISTRATOR-0078D4?style=for-the-badge&labelColor=003366" alt="Step 11: Verify MFA Recovery as Administrator"/>
+</h3>
 
 **Goal:** Confirm that the employee's authentication method was successfully restored.
 
@@ -390,7 +412,9 @@ This demonstrated how administrators can inspect authentication details rather t
 
 ---
 
-## 🎫 Step 12: Help Desk Incident Documentation
+<h3>
+  <img src="https://img.shields.io/badge/STEP_12-HELP_DESK_INCIDENT_DOCUMENTATION-0078D4?style=for-the-badge&labelColor=003366" alt="Step 12: Help Desk Incident Documentation"/>
+</h3>
 
 The following written, simulated support ticket (not an exported ticket from a ticketing system) documents the incident, investigation, corrective actions, and resolution.
 
