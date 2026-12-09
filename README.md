@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="PASTE-ADDRESS-HERE" width="400" alt="Microsoft Entra ID"/>
+  <img src="https://img.shields.io/badge/Microsoft_Entra_ID-0078D4?style=for-the-badge" width="500" alt="Microsoft Entra ID"/>
 </p>
 
 <h1 align="center">Microsoft Entra ID User Support Lab</h1>
