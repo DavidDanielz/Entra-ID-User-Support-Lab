@@ -91,7 +91,7 @@ Throughout this project, I worked from both the administrator's and the end user
 
 **Result:** Jon Snow was successfully provisioned as a member of the Microsoft Entra ID tenant.
 
-![Jon Snow user account](images/01-new-user.png)
+![Jon Snow user account](01-new-user.png)
 
 ---
 
