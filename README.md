@@ -131,7 +131,7 @@ Now, let's get started before the White Walkers arrive.
 
 **Group configuration:**
 
-![Security group setup](02-group-setup.png)
+![Security group setup](images/02-group-setup.png)
 
 **Result:** Jon Snow was successfully added as a direct member of the Nights-Watch-Security group, establishing a foundation for group-based access management.
 
