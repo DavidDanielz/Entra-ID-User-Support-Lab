@@ -487,15 +487,6 @@ If you've made it this far, thank you for taking the time to review my project. 
 
 ---
 
-## 📚 Microsoft Resources
-
-- [Microsoft Entra ID Documentation](https://learn.microsoft.com/en-us/entra/identity/)
-- [Authentication Methods](https://learn.microsoft.com/en-us/entra/identity/authentication/concept-authentication-methods)
-- [Sign-in Logs](https://learn.microsoft.com/en-us/entra/identity/monitoring-health/concept-sign-ins)
-- [Authentication Error Codes](https://learn.microsoft.com/en-us/entra/identity-platform/reference-error-codes)
-
----
-
 ## 👨‍💻 Author
 
 **David Peralta**
