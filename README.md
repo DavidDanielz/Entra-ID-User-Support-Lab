@@ -101,11 +101,11 @@ Now, let's get started before the White Walkers arrive.
 
 **Account configuration:**
 
-![New user setup](01-new-user-setup.png)
+![New user setup](images/01-new-user-setup.png)
 
 **Result:** Verified that Jon Snow was successfully provisioned as a member of the Microsoft Entra ID tenant.
 
-![Jon Snow user account](01-new-user.png)
+![Jon Snow user account](images/01-new-user.png)
 
 ---
 
@@ -135,7 +135,7 @@ Now, let's get started before the White Walkers arrive.
 
 **Result:** Jon Snow was successfully added as a direct member of the Nights-Watch-Security group, establishing a foundation for group-based access management.
 
-![Night's Watch security group membership](02-group-member.png)
+![Night's Watch security group membership](images/02-group-member.png)
 
 ---
 
@@ -152,7 +152,7 @@ Now, let's get started before the White Walkers arrive.
 
 **Result:** Security defaults were already enabled, providing baseline identity protections. No configuration changes were necessary.
 
-![Microsoft Entra security defaults enabled](03-security-defaults.png)
+![Microsoft Entra security defaults enabled](images/03-security-defaults.png)
 
 ---
 
@@ -170,11 +170,11 @@ Now, let's get started before the White Walkers arrive.
 
 **Before MFA registration:**
 
-![Security information before MFA](04-before-mfa.png)
+![Security information before MFA](images/04-before-mfa.png)
 
 **Result:** Microsoft Authenticator was successfully registered as an authentication method for Jon Snow.
 
-![Microsoft Authenticator successfully registered](04-mfa-registered.png)
+![Microsoft Authenticator successfully registered](images/04-mfa-registered.png)
 
 ---
 
@@ -200,9 +200,9 @@ Now, let's get started before the White Walkers arrive.
 
 **Result:** The existing Microsoft Authenticator registration was removed, allowing the employee to register the authentication method again.
 
-![Require MFA re-registration](05-reregister-mfa.png)
+![Require MFA re-registration](images/05-reregister-mfa.png)
 
-![MFA reset confirmed](05-mfa-reset-confirmed.png)
+![MFA reset confirmed](images/05-mfa-reset-confirmed.png)
 
 **Security consideration:** In a production environment, the technician must verify the employee's identity and follow organizational security procedures before resetting authentication methods. This project used a controlled test account.
 
@@ -226,7 +226,7 @@ To invalidate existing refresh tokens and verify the administrative changes, I p
 
 Session revocation invalidates refresh tokens but does not necessarily terminate every active session immediately.
 
-![Session revocation](05-revoke-sessions.png)
+![Session revocation](images/05-revoke-sessions.png)
 
 *Audit log findings are documented above; no separate audit log screenshot is included.*
 
@@ -247,7 +247,7 @@ Session revocation invalidates refresh tokens but does not necessarily terminate
 
 **Result:** Microsoft Authenticator was successfully re-registered.
 
-![Microsoft Authenticator restored](06-mfa-restored.png)
+![Microsoft Authenticator restored](images/06-mfa-restored.png)
 
 ---
 
@@ -264,7 +264,7 @@ Session revocation invalidates refresh tokens but does not necessarily terminate
 
 **Result:** Account access was verified. This confirms successful sign-in, not a fresh MFA challenge.
 
-![Successful employee sign-in](07-successful-sign-in.png)
+![Successful employee sign-in](images/07-successful-sign-in.png)
 
 ---
 
@@ -282,7 +282,7 @@ Session revocation invalidates refresh tokens but does not necessarily terminate
 
 **Result:** Located and reviewed authentication events associated with Jon Snow's account.
 
-![Microsoft Entra sign-in logs](08-sign-in-logs.png)
+![Microsoft Entra sign-in logs](images/08-sign-in-logs.png)
 
 ---
 
@@ -318,7 +318,7 @@ Rather than assuming MFA was the issue, I investigated the failed authentication
 
 The investigation confirmed that the failed sign-in involved invalid credentials rather than an MFA failure.
 
-![Failed sign-in error investigation](09-failed-sign-in-details.png)
+![Failed sign-in error investigation](images/09-failed-sign-in-details.png)
 
 ---
 
@@ -348,7 +348,7 @@ The investigation confirmed that the failed sign-in involved invalid credentials
 
 This demonstrated the importance of reviewing authentication details rather than relying solely on the overall sign-in status.
 
-![Successful MFA authentication details](10-mfa-authentication-details.png)
+![Successful MFA authentication details](images/10-mfa-authentication-details.png)
 
 ---
 
@@ -377,7 +377,7 @@ This demonstrated the importance of reviewing authentication details rather than
 
 **Result:** Confirmed that Microsoft Authenticator was restored and listed as a usable authentication method.
 
-![Administrator-side MFA recovery verification](11-mfa-recovery-verified.png)
+![Administrator-side MFA recovery verification](images/11-mfa-recovery-verified.png)
 
 **Testing limitation:** The subsequent sign-in did not trigger a new MFA challenge. Security defaults do not necessarily require MFA during every standard user sign-in. Account access and restored MFA registration were verified, but a fresh post-recovery MFA challenge was not observed.
 
